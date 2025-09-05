@@ -1,5 +1,7 @@
 ## Postman Documentation Link: https://documenter.getpostman.com/view/39189384/2sB3Hkpzxw
 
+## Deployed Link : https://nextjs-api-task.onrender.com/
+
 
 
 # CRUD API Basics in Next.js 15 (App Router)
